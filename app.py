@@ -12,7 +12,7 @@ st.set_page_config(
     layout="wide"
 )
 
-MODEL_PATH = "/content/drive/MyDrive/YOLO_Lab/PPE_Detection-2/weights/best.pt"
+MODEL_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "best.pt")
 
 @st.cache_resource
 def load_model():
